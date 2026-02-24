@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gentle Care Family Dental — Warm, Trusted Dentistry</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--forest:#1a6b4a;--forest-dark:#0f4a31;--forest-light:#dcfce7;--sage:#f0fdf4;--cream:#fefdf8;--sand:#fef3c7;--bark:#292524;--stone:#78716c;--coral:#f97316;--coral-light:#fff7ed}
+body{font-family:'Nunito',sans-serif;color:var(--bark);background:var(--cream);overflow-x:hidden}
+html{scroll-behavior:smooth}
+
+.top-bar{background:var(--forest-dark);color:white;padding:10px 40px;display:flex;justify-content:space-between;font-size:13px;font-weight:600}
+.top-bar a{color:#86efac;text-decoration:none}
+nav{position:sticky;top:0;z-index:100;background:white;padding:16px 50px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 20px rgba(0,0,0,.06)}
+.logo{font-family:'DM Serif Display',serif;font-size:26px;color:var(--forest);display:flex;align-items:center;gap:10px}
+.logo-leaf{font-size:32px}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:var(--bark);text-decoration:none;font-size:14px;font-weight:700;transition:color .3s}
+nav a:hover{color:var(--forest)}
+.nav-btn{background:var(--forest)!important;color:white!important;padding:12px 26px;border-radius:8px}
+.nav-btn:hover{background:var(--forest-dark)!important}
+
+.hero{padding:80px 40px 100px;display:grid;grid-template-columns:1fr 1fr;gap:60px;max-width:1240px;margin:0 auto;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--forest-light);color:var(--forest);padding:8px 18px;border-radius:50px;font-size:13px;font-weight:800;margin-bottom:20px}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(2.5rem,5vw,4rem);color:var(--bark);line-height:1.15}
+.hero h1 span{color:var(--forest)}
+.hero-text{color:var(--stone);font-size:17px;line-height:1.8;margin:20px 0 30px;max-width:480px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:16px 32px;border-radius:8px;font-size:15px;font-weight:700;text-decoration:none;transition:all .3s;cursor:pointer;border:none;font-family:'Nunito',sans-serif}
+.btn-green{background:var(--forest);color:white;box-shadow:0 4px 15px rgba(26,107,74,.2)}.btn-green:hover{background:var(--forest-dark);transform:translateY(-2px)}
+.btn-warm{background:var(--coral);color:white}.btn-warm:hover{background:#ea6c08;transform:translateY(-2px)}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+.hero-right{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hero-stat{background:white;border-radius:16px;padding:28px;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.05);transition:all .3s}
+.hero-stat:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.hero-stat .num{font-family:'DM Serif Display',serif;font-size:36px;color:var(--forest);line-height:1}
+.hero-stat .label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--stone);margin-top:6px}
+.hero-stat:nth-child(2){background:var(--forest);color:white}.hero-stat:nth-child(2) .num{color:white}.hero-stat:nth-child(2) .label{color:#bbf7d0}
+
+.promise{background:var(--forest);padding:60px 40px;text-align:center;color:white}
+.promise-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.promise-item{padding:20px}
+.promise-item .icon{font-size:32px;margin-bottom:12px}
+.promise-item h4{font-size:16px;font-weight:800;margin-bottom:6px}
+.promise-item p{font-size:13px;color:#bbf7d0;line-height:1.6}
+
+section{padding:90px 40px}
+.section-head{text-align:center;margin-bottom:60px}
+.section-head .eyebrow{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:3px;color:var(--forest);margin-bottom:10px}
+.section-head h2{font-family:'DM Serif Display',serif;font-size:clamp(2rem,4vw,3rem)}
+.section-head h2 span{color:var(--forest)}
+.section-head p{color:var(--stone);font-size:15px;margin-top:10px;max-width:500px;margin-left:auto;margin-right:auto}
+
+.services{background:white}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;max-width:1200px;margin:0 auto}
+.svc{display:flex;gap:18px;background:var(--sage);border-radius:14px;padding:28px;transition:all .3s;border:2px solid transparent}
+.svc:hover{border-color:var(--forest);transform:translateY(-4px);box-shadow:0 12px 30px rgba(26,107,74,.08)}
+.svc-emoji{font-size:32px;flex-shrink:0;width:50px;height:50px;background:white;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.svc h3{font-size:17px;font-weight:800;margin-bottom:4px}
+.svc p{font-size:13px;color:var(--stone);line-height:1.6}
+.svc .pr{font-size:14px;color:var(--forest);font-weight:800;margin-top:8px}
+
+.team{background:var(--sage)}
+.team-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1100px;margin:0 auto}
+.tc{background:white;border-radius:20px;overflow:hidden;transition:all .3s;box-shadow:0 4px 15px rgba(0,0,0,.04)}
+.tc:hover{transform:translateY(-6px);box-shadow:0 15px 40px rgba(0,0,0,.08)}
+.tc-top{background:linear-gradient(135deg,var(--forest-light),#a7f3d0);height:80px;position:relative}
+.tc-avatar{width:80px;height:80px;border-radius:50%;background:var(--forest);border:4px solid white;display:flex;align-items:center;justify-content:center;font-size:36px;position:absolute;bottom:-40px;left:50%;transform:translateX(-50%);box-shadow:0 4px 15px rgba(0,0,0,.1)}
+.tc-body{padding:54px 28px 28px;text-align:center}
+.tc-body h3{font-family:'DM Serif Display',serif;font-size:22px;margin-bottom:2px}
+.tc-body .role{font-size:12px;color:var(--forest);font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px}
+.tc-body p{font-size:14px;color:var(--stone);line-height:1.7}
+.tc-body .yrs{display:inline-block;background:var(--forest-light);color:var(--forest-dark);font-size:12px;font-weight:800;padding:5px 14px;border-radius:50px;margin-top:12px}
+
+.insurance-section{background:white}
+.ins-flex{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:900px;margin:0 auto}
+.ins-tag{padding:12px 24px;background:var(--sage);border-radius:10px;font-weight:700;font-size:14px;transition:all .3s;border:2px solid transparent;display:flex;align-items:center;gap:8px}
+.ins-tag:hover{border-color:var(--forest);transform:translateY(-2px)}
+.ins-tag .check{color:var(--forest);font-weight:800}
+.ins-note{text-align:center;margin-top:24px;font-size:14px;color:var(--stone)}
+
+.reviews-section{background:var(--sage)}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;max-width:1200px;margin:0 auto}
+.rev{background:white;border-radius:18px;padding:32px;position:relative;transition:all .3s;box-shadow:0 4px 15px rgba(0,0,0,.03)}
+.rev:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.06)}
+.rev .stars{color:#fbbf24;font-size:18px;letter-spacing:2px;margin-bottom:12px}
+.rev .quote{font-size:15px;color:#555;line-height:1.8;font-style:italic}
+.rev-foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid #f5f5f4}
+.rev-foot .name{font-weight:800;font-size:14px}
+.rev-foot .via{font-size:11px;color:var(--stone);font-weight:700;background:var(--sage);padding:4px 10px;border-radius:50px}
+
+.cta-strip{background:linear-gradient(135deg,var(--coral),#fb923c);padding:60px 40px;text-align:center;color:white}
+.cta-strip h2{font-family:'DM Serif Display',serif;font-size:clamp(2rem,4vw,3rem);margin-bottom:12px}
+.cta-strip p{font-size:16px;opacity:.85;margin-bottom:30px;max-width:500px;margin-left:auto;margin-right:auto}
+.btn-white{background:white;color:var(--coral);font-weight:800}.btn-white:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.15)}
+
+.booking{background:var(--cream)}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;max-width:1100px;margin:0 auto;align-items:start}
+.book-info h3{font-family:'DM Serif Display',serif;font-size:28px;margin-bottom:20px}
+.book-info h3 span{color:var(--forest)}
+.info-row{display:flex;gap:14px;align-items:flex-start;margin-bottom:20px}
+.info-icon{width:44px;height:44px;background:var(--forest-light);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.info-text h4{font-size:15px;font-weight:800;margin-bottom:2px}
+.info-text p{font-size:14px;color:var(--stone);line-height:1.5}
+.hours-table{margin-top:24px;width:100%}
+.hours-table .hr{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #e7e5e4;font-size:14px}
+.hours-table .hr .day{font-weight:700}
+.hours-table .hr .time{color:var(--forest);font-weight:600}
+.book-form{background:white;border-radius:24px;padding:40px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
+.book-form h3{font-family:'DM Serif Display',serif;font-size:24px;margin-bottom:6px;text-align:center}
+.book-form .sub{font-size:13px;color:var(--stone);text-align:center;margin-bottom:24px}
+.fg{margin-bottom:16px}
+.fg label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:var(--forest-dark);display:block;margin-bottom:6px}
+.fg input,.fg select,.fg textarea{width:100%;padding:13px 16px;border:2px solid #e7e5e4;border-radius:10px;font-family:'Nunito',sans-serif;font-size:14px;transition:all .3s}
+.fg input:focus,.fg select:focus{outline:none;border-color:var(--forest);box-shadow:0 0 0 3px rgba(26,107,74,.1)}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sub-btn{width:100%;padding:16px;background:var(--forest);color:white;border:none;border-radius:10px;font-family:'Nunito',sans-serif;font-size:16px;font-weight:800;cursor:pointer;transition:all .3s}
+.sub-btn:hover{background:var(--forest-dark);transform:translateY(-2px)}
+.form-safe{text-align:center;margin-top:12px;font-size:12px;color:var(--stone);display:flex;align-items:center;justify-content:center;gap:6px}
+
+footer{background:var(--bark);color:white;padding:50px 40px 24px;text-align:center}
+.foot-logo{font-family:'DM Serif Display',serif;font-size:28px;color:var(--forest-light);margin-bottom:12px}
+.foot-info{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;font-size:14px;color:rgba(255,255,255,.5);margin:16px 0 24px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:18px;font-size:11px;color:rgba(255,255,255,.25)}
+
+@media(max-width:968px){.hero,.book-grid{grid-template-columns:1fr}.hero-right{max-width:400px}.promise-inner{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){nav ul{display:none}.fr{grid-template-columns:1fr}.top-bar{flex-direction:column;gap:4px;text-align:center}.promise-inner{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+<span>📍 135 W Slaughter Lane, Austin TX 78748</span>
+<span>📞 <a href="tel:+15557890123">(555) 789-0123</a> &nbsp;|&nbsp; 🚨 <a href="tel:+15557890123">Dental Emergency? Call Now</a></span>
+</div>
+
+<nav>
+<div class="logo"><span class="logo-leaf">🌿</span>Gentle Care Dental</div>
+<ul>
+<li><a href="#services">Services</a></li>
+<li><a href="#team">Dentists</a></li>
+<li><a href="#insurance">Insurance</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#book" class="nav-btn">Book Now</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div>
+<div class="hero-badge">🌟 Voted Best Family Dentist 2025</div>
+<h1>Dental Care That Feels Like <span>Family</span></h1>
+<p class="hero-text">We believe going to the dentist shouldn't feel scary. Our warm, patient team takes the time to listen, explain, and make sure you're comfortable every step of the way.</p>
+<div class="btn-row">
+<a href="#book" class="btn btn-green">Book Your Visit 😊</a>
+<a href="tel:+15557890123" class="btn btn-warm">📞 Call (555) 789-0123</a>
+</div>
+</div>
+<div class="hero-right">
+<div class="hero-stat"><div class="num">4.9★</div><div class="label">Google Rating</div></div>
+<div class="hero-stat"><div class="num">500+</div><div class="label">Happy Patients</div></div>
+<div class="hero-stat"><div class="num">15+</div><div class="label">Years Trusted</div></div>
+<div class="hero-stat"><div class="num">0%</div><div class="label">Financing Available</div></div>
+</div>
+</section>
+
+<div class="promise">
+<div class="promise-inner">
+<div class="promise-item"><div class="icon">🤝</div><h4>Honest Treatment</h4><p>We'll never recommend work you don't need. Transparency is our policy.</p></div>
+<div class="promise-item"><div class="icon">😌</div><h4>Comfort First</h4><p>Sedation options, warm blankets, and a gentle approach for anxious patients.</p></div>
+<div class="promise-item"><div class="icon">👨‍👩‍👧‍👦</div><h4>All Ages Welcome</h4><p>From baby's first tooth to grandma's dentures. True family dentistry.</p></div>
+<div class="promise-item"><div class="icon">⏰</div><h4>Respect Your Time</h4><p>On-time appointments. Minimal wait. We value your schedule.</p></div>
+</div>
+</div>
+
+<section class="services" id="services">
+<div class="section-head"><div class="eyebrow">What We Offer</div><h2>Comprehensive <span>Dental Services</span></h2><p>Everything your family needs for healthy, beautiful smiles</p></div>
+<div class="svc-grid">
+<div class="svc"><div class="svc-emoji">🦷</div><div><h3>Cleanings & Exams</h3><p>Gentle cleanings, digital X-rays, oral cancer screening, and personalized hygiene plans.</p><div class="pr">From $99</div></div></div>
+<div class="svc"><div class="svc-emoji">👶</div><div><h3>Children's Dentistry</h3><p>Fun, patient care for kids. Sealants, fluoride, and building healthy habits early.</p><div class="pr">From $75</div></div></div>
+<div class="svc"><div class="svc-emoji">✨</div><div><h3>Teeth Whitening</h3><p>Professional whitening that's safe and effective. In-office or take-home options.</p><div class="pr">From $299</div></div></div>
+<div class="svc"><div class="svc-emoji">😁</div><div><h3>Invisalign</h3><p>Straighten your teeth without metal braces. Free smile assessment included.</p><div class="pr">From $3,500</div></div></div>
+<div class="svc"><div class="svc-emoji">🔧</div><div><h3>Crowns & Bridges</h3><p>Same-day CEREC crowns available. Natural-looking restorations that last.</p><div class="pr">From $800</div></div></div>
+<div class="svc"><div class="svc-emoji">🦿</div><div><h3>Dental Implants</h3><p>Permanent tooth replacement. Full implant services from consult to crown.</p><div class="pr">From $3,000</div></div></div>
+<div class="svc"><div class="svc-emoji">🏥</div><div><h3>Emergency Care</h3><p>Toothache? Broken tooth? Same-day emergency appointments available.</p><div class="pr">Call Now</div></div></div>
+<div class="svc"><div class="svc-emoji">😴</div><div><h3>Sedation Dentistry</h3><p>Nitrous oxide and oral sedation for patients with dental anxiety.</p><div class="pr">Ask Us</div></div></div>
+</div>
+</section>
+
+<section class="team" id="team">
+<div class="section-head"><div class="eyebrow">Your Care Team</div><h2>Dentists Who <span>Actually Listen</span></h2><p>We take the time to understand your concerns and explain your options</p></div>
+<div class="team-cards">
+<div class="tc"><div class="tc-top"></div><div class="tc-avatar">👨‍⚕️</div><div class="tc-body"><h3>Dr. Steven Knight</h3><div class="role">General & Cosmetic Dentistry</div><p>"I became a dentist to help people feel confident in their smile. I'll always be honest about what you need — and what you don't."</p><div class="yrs">15+ Years</div></div></div>
+<div class="tc"><div class="tc-top"></div><div class="tc-avatar">👩‍⚕️</div><div class="tc-body"><h3>Dr. Maria Torrey</h3><div class="role">Pediatric & Family Dentistry</div><p>"Kids deserve a dentist who makes them feel safe. I love seeing little ones leave with big smiles and no tears."</p><div class="yrs">12+ Years</div></div></div>
+<div class="tc"><div class="tc-top"></div><div class="tc-avatar">😊</div><div class="tc-body"><h3>Crystal Henderson, RDH</h3><div class="role">Lead Dental Hygienist</div><p>"A great cleaning should be thorough AND comfortable. I take pride in being gentle while being meticulous."</p><div class="yrs">8+ Years</div></div></div>
+</div>
+</section>
+
+<section class="insurance-section" id="insurance">
+<div class="section-head"><div class="eyebrow">Insurance & Payment</div><h2>Making Dental Care <span>Affordable</span></h2><p>We accept most major insurance plans and offer flexible payment options</p></div>
+<div class="ins-flex">
+<div class="ins-tag"><span class="check">✓</span>Delta Dental</div>
+<div class="ins-tag"><span class="check">✓</span>Cigna</div>
+<div class="ins-tag"><span class="check">✓</span>Aetna</div>
+<div class="ins-tag"><span class="check">✓</span>MetLife</div>
+<div class="ins-tag"><span class="check">✓</span>United Healthcare</div>
+<div class="ins-tag"><span class="check">✓</span>Guardian</div>
+<div class="ins-tag"><span class="check">✓</span>Humana</div>
+<div class="ins-tag"><span class="check">✓</span>GEHA</div>
+<div class="ins-tag"><span class="check">✓</span>Medicaid</div>
+<div class="ins-tag"><span class="check">💳</span>CareCredit 0% APR</div>
+<div class="ins-tag"><span class="check">💰</span>In-House Savings Plan</div>
+</div>
+<p class="ins-note">Don't see your plan? Call us — we work with most providers. No insurance? Ask about our $199/year savings plan.</p>
+</section>
+
+<section class="reviews-section" id="reviews">
+<div class="section-head"><div class="eyebrow">Patient Love</div><h2>Why Families <span>Trust Us</span></h2><p>Real reviews from real families</p></div>
+<div class="rev-grid">
+<div class="rev"><div class="stars">★★★★★</div><p class="quote">"Dr. Knight is the first dentist who actually took time to explain everything. No pressure, no upselling. Just honest, great care. My whole family comes here now."</p><div class="rev-foot"><span class="name">— Sarah M.</span><span class="via">Google</span></div></div>
+<div class="rev"><div class="stars">★★★★★</div><p class="quote">"My 4-year-old used to scream at the dentist. Dr. Torrey had her laughing within 5 minutes. She actually ASKS to go now. That's a miracle."</p><div class="rev-foot"><span class="name">— Michelle R.</span><span class="via">Google</span></div></div>
+<div class="rev"><div class="stars">★★★★★</div><p class="quote">"I hadn't been to a dentist in 8 years because of anxiety. Crystal and Dr. Knight made me feel zero judgment and total comfort. I'm finally caught up and my teeth look amazing."</p><div class="rev-foot"><span class="name">— James T.</span><span class="via">Yelp</span></div></div>
+</div>
+</section>
+
+<div class="cta-strip">
+<h2>New Patient Special: $99 Exam + Cleaning + X-Rays</h2>
+<p>Normally $350. Save $250 on your first visit. Limited availability.</p>
+<a href="#book" class="btn btn-white">Claim Your $99 Visit →</a>
+</div>
+
+<section class="booking" id="book">
+<div class="book-grid">
+<div class="book-info">
+<h3>Let's Get You <span>Smiling</span></h3>
+<div class="info-row"><div class="info-icon">📍</div><div class="info-text"><h4>Our Office</h4><p>135 W Slaughter Lane, Suite C<br>Austin, TX 78748</p></div></div>
+<div class="info-row"><div class="info-icon">📞</div><div class="info-text"><h4>Phone</h4><p>(555) 789-0123<br>Emergency line available 24/7</p></div></div>
+<div class="info-row"><div class="info-icon">✉️</div><div class="info-text"><h4>Email</h4><p>hello@gentlecaredental.com</p></div></div>
+<div class="hours-table">
+<div class="hr"><span class="day">Monday - Thursday</span><span class="time">8:00 AM — 5:00 PM</span></div>
+<div class="hr"><span class="day">Friday</span><span class="time">8:00 AM — 1:00 PM</span></div>
+<div class="hr"><span class="day">Saturday</span><span class="time">By Appointment</span></div>
+<div class="hr"><span class="day">Sunday</span><span class="time">Closed</span></div>
+</div>
+</div>
+<div class="book-form">
+<h3>Request Appointment</h3>
+<div class="sub">We'll confirm within 2 hours</div>
+<div class="fr"><div class="fg"><label>Full Name</label><input type="text" placeholder="Jane Smith"></div><div class="fg"><label>Phone</label><input type="tel" placeholder="(555) 789-0123"></div></div>
+<div class="fr"><div class="fg"><label>Email</label><input type="email" placeholder="jane@email.com"></div><div class="fg"><label>Insurance</label><select><option>Delta Dental</option><option>Cigna</option><option>Aetna</option><option>MetLife</option><option>United Healthcare</option><option>No Insurance</option><option>Other</option></select></div></div>
+<div class="fr"><div class="fg"><label>Service</label><select><option>Cleaning & Exam ($99 New Patient)</option><option>Teeth Whitening</option><option>Filling / Crown</option><option>Invisalign Consult (Free)</option><option>Emergency / Pain</option><option>Kids Visit</option><option>Other</option></select></div><div class="fg"><label>Preferred Date</label><input type="date"></div></div>
+<div class="fg"><label>New or Returning?</label><select><option>New Patient — $99 Special</option><option>Returning Patient</option></select></div>
+<button class="sub-btn">REQUEST APPOINTMENT →</button>
+<div class="form-safe">🔒 Your info is secure. We'll verify insurance before your visit.</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="foot-logo">🌿 Gentle Care Family Dental</div>
+<div class="foot-info"><span>📍 135 W Slaughter Ln, Austin TX</span><span>📞 (555) 789-0123</span><span>✉️ hello@gentlecaredental.com</span></div>
+<div class="foot-bottom">© 2026 Gentle Care Family Dental. All rights reserved. Website by Scientia Thrive.</div>
+</footer>
+
+</body>
+</html>
